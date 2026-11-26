@@ -1,0 +1,173 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.7;
+}
+
+header {
+    text-align: center;
+    padding: 55px 20px;
+    background: linear-gradient(135deg, #596994, #536e3d);
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 18px;
+    background: #1e293b;
+}
+
+nav a {
+    color: #93c5fd;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+main {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    border: 1px solid #334155;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card h2 {
+    color: #60a5fa;
+    margin-bottom: 18px;
+}
+
+.card p {
+    margin-bottom: 15px;
+}
+
+.exemplos {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.exemplos div {
+    background: #27264e;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #c4b5fd;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 8px;
+    border: 1px solid #475569;
+    background: #0f172a;
+    color: white;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: #697897;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #657191;
+    transform: translateY(-2px);
+}
+
+.resultado {
+    margin-top: 20px;
+    padding: 20px;
+    background: #0f172a;
+    border-left: 4px solid #4e5f96;
+    border-radius: 8px;
+    word-break: break-word;
+}
+
+.resultado h3 {
+    color: #4f6586;
+}
+
+.detalhe-item {
+    padding: 10px;
+    background: #334155;
+    margin-top: 8px;
+    border-radius: 6px;
+}
+
+pre {
+    background: #0f172a;
+    color: #505ead;
+    padding: 20px;
+    border-radius: 10px;
+    overflow-x: auto;
+    margin: 15px 0;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #1e293b;
+    color: #94a3b8;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .exemplos {
+        flex-wrap: wrap;
+    }
+}
