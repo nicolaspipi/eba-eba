@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Segurança Digital | Algoritmos de Hash</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Segurança Digital</h1>
+        <p>Aprenda sobre criptografia e algoritmos de Hash</p>
+    </header>
+
+    <nav>
+        <a href="#introducao">Introdução</a>
+        <a href="#criptografia">Criptografia</a>
+        <a href="#hash">Algoritmo Hash</a>
+        <a href="#conclusao">Conclusão</a>
+    </nav>
+
+    <main>
+
+        <section id="introducao" class="card">
+            <h2>Olá, estudante!</h2>
+
+            <p>
+                Agora você pode observar seu algoritmo e pensar
+                em novas possibilidades de melhoria, considerando
+                letras maiúsculas e números.
+            </p>
+
+            <p>
+                Mas surge uma questão importante:
+                <strong>esse algoritmo é realmente seguro?</strong>
+            </p>
+
+            <p>
+                Uma criptografia baseada em substituição pode ser
+                quebrada com relativa facilidade quando alguém
+                identifica os padrões utilizados.
+            </p>
+        </section>
+
+        <section id="criptografia" class="card">
+            <h2>Explorando a criptografia</h2>
+
+            <p>
+                Imagine que alguém descubra algumas relações
+                entre as letras:
+            </p>
+
+            <div class="exemplos">
+                <div>A → Q</div>
+                <div>L → P</div>
+            </div>
+
+            <p>
+                Com essas informações, uma pessoa pode continuar
+                analisando o dicionário e descobrir a lógica
+                utilizada para criptografar as mensagens.
+            </p>
+
+            <p>
+                Por isso, esse tipo de criptografia não é
+                considerado seguro para ambientes digitais.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>O que é Hash?</h2>
+
+            <p>
+                O Hash é uma técnica que transforma uma informação
+                em um resultado de tamanho definido.
+            </p>
+
+            <p>
+                Ele é utilizado para proteger informações em
+                sistemas digitais, bancos de dados e criptomoedas.
+            </p>
+
+            <p>
+                Diferentemente de uma criptografia reversível,
+                uma função hash segura é projetada para dificultar
+                extremamente a recuperação da informação original.
+            </p>
+        </section>
+
+        <section id="hash" class="card">
+            <h2>Calculadora de Hash</h2>
+
+            <p>
+                Digite uma senha abaixo para observar como funciona
+                um algoritmo simples que soma os valores ASCII.
+            </p>
+
+            <label for="senha">Digite sua senha:</label>
+
+            <input
+                type="text"
+                id="senha"
+                placeholder="Exemplo: olecram"
+            >
+
+            <button onclick="calcularHash()">
+                Calcular Hash
+            </button>
+
+            <div id="resultado" class="resultado">
+                <p>O resultado aparecerá aqui.</p>
+            </div>
+
+            <div id="detalhes"></div>
+        </section>
+
+        <section class="card">
+            <h2>Entendendo o algoritmo</h2>
+
+            <p>O algoritmo utilizado é:</p>
+
+            <pre>
+function calculaHash(senha) {
+    let valor = 0;
+
+    for (let letra of senha) {
+        valor += letra.charCodeAt(0);
+    }
+
+    return valor;
+}
+            </pre>
+
+            <p>
+                Cada caractere possui um valor numérico.
+                O programa percorre todos os caracteres e soma
+                seus valores para produzir o resultado.
+            </p>
+
+            <p>
+                Exemplo:
+            </p>
+
+            <ul>
+                <li>O → 111</li>
+                <li>L → 108</li>
+                <li>A → 97</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Uma observação importante</h2>
+
+            <p>
+                Esse algoritmo é apenas um exemplo educativo.
+                Ele não é seguro para armazenar senhas reais.
+            </p>
+
+            <p>
+                Diferentes senhas podem gerar o mesmo resultado,
+                pois apenas somamos os valores dos caracteres.
+            </p>
+
+            <p>
+                Sistemas reais utilizam algoritmos especializados,
+                como Argon2id, scrypt e bcrypt, para proteger senhas.
+            </p>
+        </section>
+
+        <section id="conclusao" class="card">
+            <h2>Conclusão</h2>
+
+            <p>
+                Neste projeto, aprendemos sobre criptografia,
+                segurança digital e algoritmos de Hash.
+            </p>
+
+            <p>
+                Também vimos como utilizar funções para organizar
+                e reutilizar códigos.
+            </p>
+
+            <p>
+                Continue estudando e aprimorando seus conhecimentos
+                em programação e segurança digital!
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Projeto Educacional | Segurança Digital</p>
+        <p>Desenvolvido para fins de aprendizagem 💙</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
